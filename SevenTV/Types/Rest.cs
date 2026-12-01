@@ -9,6 +9,7 @@
         public string? display_name = null;
         public long linked_at = 0;
         public int emote_capacity = 0;
+        public string? emote_set_id = null;
         public EmoteSet? emote_set = null;
         public User? user = null;
     }
@@ -21,6 +22,7 @@
         public string? avatar_url = null;
         public string? biography = null;
         public Style? style = null;
+        public string? emote_set_id = null;
         public EmoteSet[]? emote_sets = null;
         public Editor[]? editors = null;
         public string[]? roles = null;
@@ -29,7 +31,8 @@
     public class Style
     {
         public int color = 0;
-        public string? paint = null;
+        public string? paint_id = null;
+        public string? badge_id = null;
     }
     public class Editor
     {
