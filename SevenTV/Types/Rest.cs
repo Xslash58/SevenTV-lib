@@ -1,6 +1,6 @@
 ﻿namespace SevenTV.Types.Rest
 {
-    public enum ConnectionType { TWITCH, YOUTUBE, DISCORD, KICK };
+    public enum ConnectionType { TWITCH, YOUTUBE, DISCORD, KICK, X };
     public class Connection
     {
         public string? id = null;
